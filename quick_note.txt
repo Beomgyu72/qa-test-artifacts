@@ -1,0 +1,1 @@
+﻿This repo 'SUT' is 1st successful test with pytest, ensure your pyproject.toml is copied over
